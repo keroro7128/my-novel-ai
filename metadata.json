@@ -1,0 +1,5 @@
+{
+  "name": "Local Novel Architect",
+  "description": "A local-first AI novel writing assistant with context memory and structured project management.",
+  "requestFramePermissions": []
+}
